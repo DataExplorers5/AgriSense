@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriSense: Smarter Farms, Greener Future</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo-container">
+            <img src="./Gemini_Generated_Image_a5rg3oa5rg3oa5rg-removebg-preview.png" alt="AgriSense Logo: Smarter farms, greener future" style="height: 60px;">
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="precision.html">Precision Monitoring</a>
+            <a href="health-detection.html">Crop Health AI</a>
+            <a href="market-advisory.html">Market Advisory</a>
+            <a href="shopping.html">Agri-Shopping</a>
+            <a href="#" id="navbar-ai-chat" style="color: #ff5722; font-weight: bold;"><i class="fas fa-robot"></i> AI Chat</a>
+        </div>
+    </nav>
+
+    <header class="container" style="text-align: center; padding: 60px 20px; background: none;">
+        <h1 style="border: none;">AgriSense: Smarter farms, greener future.</h1>
+        <p style="font-size: 1.3em; color: #555; max-width: 800px; margin: 0 auto 30px;">
+            The all-in-one AI and IoT platform empowering farmers with precise soil data, predictive yield, and instant market access for sustainable and profitable harvests.
+        </p>
+        <a href="precision.html" style="display: inline-block; padding: 15px 30px; background: var(--secondary-green); color: white; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 1.1em;">
+            Explore Features
+        </a>
+    </header>
+
+    <div class="container">
+        <section class="section">
+            <h2>Our Core Features</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h3><i class="fas fa-microchip"></i> Precision Monitoring</h3>
+                    <p>Real-time tracking of soil health, moisture, and temperature via integrated IoT sensors for optimal resource management.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-seedling"></i> AI Crop Doctor</h3>
+                    <p>Instantaneous disease and pest detection from images, providing farmers with immediate, tailored remedial solutions.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-chart-line"></i> Market Advisory</h3>
+                    <p>Predictive modeling to forecast crop yield and market prices, ensuring you harvest and sell at the perfect time for maximum profit.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-shopping-cart"></i> Agri-Shopping Hub</h3>
+                    <p>A seamless, integrated marketplace to purchase recommended seeds, fertilizers, and remedies directly from the app.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="text-align: center;">
+            <h2>The Technology Behind AgriSense</h2>
+            <p style="font-size: 1.1em; color: #555;">
+                Built on a robust stack of IoT (NodeMCU/Sensors), Firebase for real-time data, and TensorFlow/OpenCV for powerful AI analytics.
+            </p>
+        </section>
+        
+        <section class="chatbot-section">
+            <h2><i class="fas fa-comments"></i> AI Assistant & Regional Language Support</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                Ask any question about your farm in English or your **regional language** using voice or text.
+            </p>
+            
+            <div id="chat-interface">
+                <div id="chat-output">
+                    **AgriBot:** Hello! I am your Smart Farming Assistant. How can I help you today?
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="user-input" placeholder="Type your question or use the mic...">
+                    <button id="mic-button" class="chat-button"><i class="fas fa-microphone"></i></button>
+                    <button id="send-button" class="chat-button">Send</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        &copy; 2025 AgriSense - Smarter farms, greener future. All rights reserved.
+    </footer>
+    
+    <script src="script.js"></script> 
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to AgriSense</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body id="welcome-body">
+    
+    <div class="welcome-overlay">
+        <div class="welcome-content">
+            <img src="./Gemini_Generated_Image_a5rg3oa5rg3oa5rg-removebg-preview.png" alt="AgriSense Logo" class="welcome-logo">
+            <h1 class="welcome-title">AgriSense</h1>
+            <h2 class="welcome-tagline">Smarter farms, greener future.</h2>
+            
+            <p class="welcome-message">
+                **Transforming agriculture** with AI and IoT for predictive farming and higher yields.
+            </p>
+            
+            <a href="index.html" class="welcome-button">
+                <i class="fas fa-leaf"></i> Enter Demo Dashboard
+            </a>
+            
+            <p class="redirect-text">Redirecting automatically in <span id="countdown">5</span> seconds...</p>
+        </div>
+    </div>
+
+    <script>
+        // --- Auto-redirect and Countdown Script ---
+        const countdownElement = document.getElementById('countdown');
+        let countdown = 5;
+
+        // Function to update the countdown
+        const updateCountdown = () => {
+            countdown--;
+            countdownElement.textContent = countdown;
+
+            if (countdown <= 0) {
+                // Redirects to the main page after countdown reaches zero
+                window.location.href = 'index.html';
+            } else {
+                // Continue counting down every second
+                setTimeout(updateCountdown, 1000);
+            }
+        };
+
+        // Start the countdown when the page loads
+        setTimeout(updateCountdown, 1000);
+    </script>
+</body>
+</html>

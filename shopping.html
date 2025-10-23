@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri-Shopping Hub - AgriSense</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .product-image {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+        .product-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .product-actions button {
+            padding: 10px;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo-container">
+            <img src="./Gemini_Generated_Image_a5rg3oa5rg3oa5rg-removebg-preview.png" alt="AgriSense Logo: Smarter farms, greener future" style="height: 60px;">
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="precision.html">Precision Monitoring</a>
+            <a href="health-detection.html">Crop Health AI</a>
+            <a href="market-advisory.html">Market Advisory</a>
+            <a href="shopping.html">Agri-Shopping</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="section">
+            <h1><i class="fas fa-shopping-cart"></i> Agri-Shopping Hub: Inputs Made Easy</h1>
+            <p style="font-size: 1.1em; margin-bottom: 30px;">
+                The only integrated marketplace designed for immediate action. Get the **exact seeds, fertilizers, or treatments** you need, delivered fast.
+            </p>
+            
+            <h2>Recommended Products (Mockup)</h2>
+            <div id="shoppingMessage" style="text-align: center; margin: 10px auto 30px; padding: 10px; background: #e0f2f1; border-radius: 5px; font-weight: bold; display: none;">
+                </div>
+            
+            <div class="feature-grid">
+                <div class="feature-item" style="border-left: 5px solid red;">
+                    <img src="product_fungicide.jpg" alt="Fungicide Product" class="product-image">
+                    <h3><i class="fas fa-flask"></i> Fungicide (Urgent!)</h3>
+                    <p>**AI Recommended:** Treatment for Early Blight. Quantity estimated for 1 acre based on current disease detection.</p>
+                    <div class="product-actions">
+                        <button id="cart-fungicide" style="background: red;">Add to Cart</button>
+                        <button id="buy-fungicide" style="background: #9d0000;">Buy Now</button>
+                    </div>
+                </div>
+                
+                <div class="feature-item" style="border-left: 5px solid blue;">
+                    <img src="product_npk.jpg" alt="NPK Booster Product" class="product-image">
+                    <h3><i class="fas fa-vial"></i> NPK Booster (Custom)</h3>
+                    <p>**IoT Recommended:** Customized fertilizer blend to raise NPK levels back to optimal range. Dosage calculated by Precision Monitoring.</p>
+                    <div class="product-actions">
+                        <button id="cart-npk" style="background: var(--primary-green);">Add to Cart</button>
+                        <button id="view-npk" style="background: blue;">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="feature-item" style="border-left: 5px solid var(--secondary-green);">
+                    <img src="product_seeds.jpg" alt="Certified Seeds Product" class="product-image">
+                    <h3><i class="fas fa-seedling"></i> Certified Seeds (High Yield)</h3>
+                    <p>High-yield, disease-resistant variety suitable for your specific climate and soil profile. Ready for the next season.</p>
+                    <div class="product-actions">
+                        <button id="cart-seeds" style="background: var(--primary-green);">Add to Cart</button>
+                        <button id="view-seeds" style="background: var(--secondary-green);">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 50px;">Key Benefit: Seamless Integration</h3>
+            <p>Eliminates the risk of buying the wrong product and saves critical time during a disease outbreak. All inputs are tailored to your real-time data.</p>
+        </section>
+    </div>
+
+    <footer class="footer">
+        &copy; 2025 AgriSense - Smarter farms, greener future. All rights reserved.
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

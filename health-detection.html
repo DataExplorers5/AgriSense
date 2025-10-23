@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Crop Doctor - AgriSense</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo-container">
+            <img src="./Gemini_Generated_Image_a5rg3oa5rg3oa5rg-removebg-preview.png" alt="AgriSense Logo: Smarter farms, greener future" style="height: 60px;">
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="precision.html">Precision Monitoring</a>
+            <a href="health-detection.html">Crop Health AI</a>
+            <a href="market-advisory.html">Market Advisory</a>
+            <a href="shopping.html">Agri-Shopping</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="section">
+            <h1><i class="fas fa-seedling"></i> AI Crop Doctor: Instant Disease Detection</h1>
+            <p style="font-size: 1.1em; margin-bottom: 30px;">
+                Identify threats before they spread. Our powerful computer vision model analyzes visual evidence to provide a diagnosis in seconds, saving your entire harvest.
+            </p>
+    
+            <h3 style="margin-top: 30px;">The Diagnostic Process (Powered by TensorFlow/OpenCV)</h3>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h3>1. Capture & Upload</h3>
+                    <p>The farmer takes a picture of a suspicious leaf or crop using the app.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>2. AI Analysis</h3>
+                    <p>The image is instantly processed against a massive regional dataset of diseases and pests.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>3. Diagnosis & Remedy</h3>
+                    <p>The app returns the disease name, severity, and specific treatment (linking directly to Agri-Shopping).</p>
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 50px;"><i class="fas fa-camera"></i> Try the AI Crop Doctor Demo</h3>
+            <p style="margin-bottom: 20px;">Upload an image of your affected crop below to simulate the AI analysis.</p>
+            
+            <form id="aiDoctorUploadForm" style="max-width: 500px; margin: 0 auto; padding: 20px; border: 1px dashed var(--secondary-green); border-radius: 8px;">
+                <label for="cropImage" style="display: block; margin-bottom: 10px; font-weight: bold;">Select Crop Image (JPG/PNG):</label>
+                <input type="file" id="cropImage" name="cropImage" accept="image/*" required style="display: block; width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 4px;">
+                
+                <button type="submit" id="submitButton" style="padding: 12px 20px; background: var(--primary-green); color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; width: 100%;">
+                    Submit Image for Diagnosis
+                </button>
+            </form>
+
+            <p id="submissionMessage" style="text-align: center; margin-top: 20px; font-size: 1.2em; color: var(--primary-green); font-weight: bold; display: none;">
+                </p>
+            <h3 style="margin-top: 30px;">Key Benefit: Saves Time, Saves Crops</h3>
+            <p>Enables **early intervention** and reduces the application of unnecessary chemicals, leading to a healthier, more profitable, and greener farm.</p>
+        </section>
+    </div>
+
+    <footer class="footer">
+        &copy; 2025 AgriSense - Smarter farms, greener future. All rights reserved.
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
